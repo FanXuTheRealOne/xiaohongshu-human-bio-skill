@@ -1,0 +1,6 @@
+interface:
+  display_name: "小红书活人感简介"
+  short_description: "生成情绪癫狂但信息完整的小红书简介"
+  default_prompt: "Use $xiaohongshu-human-bio to draft a chaotic, emotional, human-feeling Xiaohongshu profile bio from my basic info."
+policy:
+  allow_implicit_invocation: true
